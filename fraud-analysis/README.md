@@ -6,7 +6,7 @@
 
 A machine learning project for detecting and analyzing fraudulent transactions using multiple classification algorithms. This project implements Decision Trees, Naive Bayes, Random Forest, SVM, and AdaBoost classifiers with comprehensive data preprocessing and model evaluation.
 
-## 🎯 Project Overview
+## Project Overview
 
 This project provides:
 - **Data Preprocessing**: Cleaning, feature engineering, and exploratory data analysis
@@ -15,13 +15,13 @@ This project provides:
 - **Production Ready**: Trained models saved as pickle files for deployment
 
 ### Models Implemented
-- ✅ Decision Tree Classifier
-- ✅ Naive Bayes Classifier  
-- ✅ Random Forest Classifier
-- ✅ Support Vector Machine (SVM)
-- ✅ AdaBoost Classifier
+- Decision Tree Classifier
+- Naive Bayes Classifier  
+- Random Forest Classifier
+- Support Vector Machine (SVM)
+- AdaBoost Classifier
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 fraud-analysis/
@@ -41,7 +41,7 @@ fraud-analysis/
 └── README.md                             # This file
 ```
 
-## 🚀 Quick Start
+## Quick Start
 
 ### Prerequisites
 - Python 3.7 or higher
@@ -81,7 +81,7 @@ Then open:
 - `notebooks/model_training_file.ipynb` - Train and evaluate models
 - `notebooks/Fraud_Analysis_Project.ipynb` - Full pipeline
 
-## 📊 Dataset
+## Dataset
 
 The project includes:
 - **y_train.csv**: Training dataset with labels
@@ -89,7 +89,7 @@ The project includes:
 
 Training/test split is already preprocessed for model evaluation.
 
-## 🔍 Notebook Descriptions
+## Notebook Descriptions
 
 ### 1. preprocessing_file.ipynb
 - Load and explore the dataset
@@ -111,7 +111,7 @@ Training/test split is already preprocessed for model evaluation.
 - Detailed confusion matrices and classification reports
 - Recommendations and insights
 
-## 📈 Model Performance Metrics
+## Model Performance Metrics
 
 Models are evaluated using:
 - **Accuracy**: Overall correctness of predictions
@@ -121,7 +121,7 @@ Models are evaluated using:
 - **Confusion Matrix**: Visual breakdown of predictions
 - **ROC-AUC**: Area under the receiver operating characteristic curve
 
-## 📚 Dependencies
+## Dependencies
 
 All required packages are listed in `requirements.txt`:
 
@@ -141,7 +141,7 @@ ipython>=7.0.0         # Enhanced Python shell
 pip install -r requirements.txt
 ```
 
-## 💾 Using Trained Models
+## Using Trained Models
 
 Trained models are saved as `.pkl` files and can be loaded for predictions:
 
@@ -156,26 +156,6 @@ with open('models/RandomForestClassifier_model.pkl', 'rb') as f:
 predictions = model.predict(X_new)
 ```
 
-## 🛠️ Configuration
-
-### Git LFS for Large Files (Optional)
-If using model files over 100MB, enable Git LFS:
-
-```bash
-git lfs install
-git lfs track "*.pkl"
-git add .gitattributes
-git commit -m "Enable Git LFS for model files"
-```
-
-## 🔐 Privacy & Security
-
-⚠️ **Important**: This repository contains:
-- ✅ Safe to share: Notebooks and code
-- ✅ Safe to share: Preprocessed labels
-- ⚠️ Review before sharing: Full transaction data (if any)
-
-No sensitive personal information (PII) is included by default.
 
 ## 📝 Usage Examples
 
@@ -201,43 +181,6 @@ predictions = rf_model.predict(X_test)
 print(classification_report(y_test, predictions))
 ```
 
-## 🤝 Contributing
-
-Contributions are welcome! Please:
-
-1. Fork the repository
-2. Create a feature branch (`git checkout -b feature/improvement`)
-3. Make your changes
-4. Commit with clear messages (`git commit -m "Add feature"`)
-5. Push to the branch (`git push origin feature/improvement`)
-6. Open a Pull Request
-
-## ⚙️ System Requirements
-
-| Requirement | Minimum | Recommended |
-|-------------|---------|-------------|
-| Python | 3.7 | 3.9+ |
-| RAM | 4 GB | 8 GB+ |
-| Disk Space | 500 MB | 1 GB+ |
-| OS | Windows/Mac/Linux | Any |
-
-## 🐛 Troubleshooting
-
-**Issue**: ModuleNotFoundError when running notebooks
-- **Solution**: Make sure you've installed requirements: `pip install -r requirements.txt`
-
-**Issue**: Jupyter kernel not found
-- **Solution**: Install Jupyter kernel: `python -m ipykernel install --user`
-
-**Issue**: Model files are too large
-- **Solution**: Use Git LFS or store models in cloud storage
-
-## 📞 Support
-
-- 📖 Check the notebooks for examples
-- 🐛 Report issues using GitHub Issues
-- 💬 Ask questions in Discussions tab
-
 ## 📜 License
 
 This project is licensed under the MIT License - see the `LICENSE` file for details.
@@ -248,14 +191,3 @@ This project is licensed under the MIT License - see the `LICENSE` file for deta
 - Jupyter community for interactive computing
 - Data Science best practices from Kaggle
 
-## 📅 Project Timeline
-
-- **Started**: 2025
-- **Last Updated**: March 2025
-- **Version**: 1.0.0
-
----
-
-## 🌟 If you find this helpful, please ⭐ star the repository!
-
-Happy fraud detecting! 🚀
